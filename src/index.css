@@ -1,0 +1,156 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Semantic color tokens. Components use only these (via Tailwind theme names). */
+:root {
+  --bg: #f6f2ec;
+  --surface: #fffdf9;
+  --surface-2: #efe8dd;
+  --border: #dcd2c4;
+  --fg: #1f1a15;
+  --muted: #625a50;
+  --primary: #0d6660;
+  --primary-hover: #0a524d;
+  --primary-fg: #ffffff;
+  --primary-soft: #d5ebe8;
+  --accent: #9a4f05;
+  --accent-strong: #f2a516;
+  --accent-soft: #fdecc8;
+  --on-accent: #1f1a15;
+  --success: #166534;
+  --success-soft: #dcf3e3;
+  --warning: #8a5a00;
+  --warning-soft: #fbefcf;
+  --danger: #b42318;
+  --danger-soft: #fde3e0;
+  --focus: #0d6660;
+  --chart-1: #0d6660;
+  --chart-2: #3f8f88;
+  --chart-3: #c58a1c;
+  --chart-4: #7a9a3c;
+  --chart-5: #2f6f3e;
+  --heat-0: #ebe4d8;
+  --heat-1: #c7e2de;
+  --heat-2: #8cc4bd;
+  --heat-3: #3f948b;
+  --heat-4: #0d6660;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #12100e;
+  --surface: #1c1916;
+  --surface-2: #27231f;
+  --border: #3b352e;
+  --fg: #f3eee7;
+  --muted: #b3a99c;
+  --primary: #4cc0b6;
+  --primary-hover: #6dd0c7;
+  --primary-fg: #06201d;
+  --primary-soft: #143a36;
+  --accent: #f6b73c;
+  --accent-strong: #f6b73c;
+  --accent-soft: #3b2e12;
+  --on-accent: #1f1a15;
+  --success: #6ee38f;
+  --success-soft: #14321e;
+  --warning: #f7cd5e;
+  --warning-soft: #372c10;
+  --danger: #ff8a7e;
+  --danger-soft: #3f1915;
+  --focus: #6dd0c7;
+  --chart-1: #4cc0b6;
+  --chart-2: #7fd3cb;
+  --chart-3: #f6b73c;
+  --chart-4: #a9c96a;
+  --chart-5: #6ee38f;
+  --heat-0: #26221e;
+  --heat-1: #1d4a45;
+  --heat-2: #24706a;
+  --heat-3: #33a096;
+  --heat-4: #6dd0c7;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-fg: var(--primary-fg);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-focus: var(--focus);
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100dvh;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 0.45);
+}
+
+@keyframes shake {
+  10%, 90% { transform: translateX(-1px); }
+  20%, 80% { transform: translateX(3px); }
+  30%, 50%, 70% { transform: translateX(-5px); }
+  40%, 60% { transform: translateX(5px); }
+}
+@keyframes pop {
+  0% { transform: scale(0.6); opacity: 0; }
+  60% { transform: scale(1.08); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes flip {
+  from { transform: rotateY(90deg); }
+  to { transform: rotateY(0); }
+}
+
+.anim-shake { animation: shake 0.4s ease-in-out; }
+.anim-pop { animation: pop 0.45s ease-out both; }
+.anim-fade { animation: fade-in 0.2s ease-out both; }
+.anim-flip { animation: flip 0.25s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

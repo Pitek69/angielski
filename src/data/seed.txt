@@ -1,0 +1,229 @@
+# Seed vocabulary: english ; polish ; category
+house ; dom ; dom
+kitchen ; kuchnia ; dom
+bedroom ; sypialnia ; dom
+bathroom ; łazienka ; dom
+living room ; salon / pokój dzienny ; dom
+ceiling ; sufit ; dom
+floor ; podłoga / piętro ; dom
+staircase ; klatka schodowa / schody ; dom
+wardrobe ; szafa ; dom
+drawer ; szuflada ; dom
+shelf ; półka ; dom
+armchair ; fotel ; dom
+pillow ; poduszka ; dom
+blanket ; koc ; dom
+mirror ; lustro ; dom
+sink ; zlew / umywalka ; dom
+fridge ; lodówka ; dom
+to do the washing-up ; zmywać naczynia ; dom
+to tidy up ; sprzątać ; dom
+rent ; czynsz ; dom
+neighbour (BrE) / neighbor (AmE) ; sąsiad ; dom
+landlord ; właściciel mieszkania ; dom
+flat (BrE) / apartment (AmE) ; mieszkanie ; dom
+motorway (BrE) / highway (AmE) ; autostrada ; podróże
+journey ; podróż ; podróże
+luggage ; bagaż ; podróże
+departure ; odjazd / odlot ; podróże
+arrival ; przyjazd / przylot ; podróże
+boarding pass ; karta pokładowa ; podróże
+customs ; urząd celny / odprawa celna ; podróże
+platform ; peron ; podróże
+ticket office ; kasa biletowa ; podróże
+return ticket ; bilet powrotny ; podróże
+delay ; opóźnienie ; podróże
+to book ; rezerwować ; podróże
+to check in ; zameldować się / odprawić się ; podróże
+sightseeing ; zwiedzanie ; podróże
+crossroads ; skrzyżowanie ; podróże
+traffic jam ; korek uliczny ; podróże
+petrol station (BrE) / gas station (AmE) ; stacja benzynowa ; podróże
+passenger ; pasażer ; podróże
+abroad ; za granicą / za granicę ; podróże
+suitcase ; walizka ; podróże
+job interview ; rozmowa kwalifikacyjna ; praca
+salary ; pensja / wynagrodzenie ; praca
+employee ; pracownik ; praca
+employer ; pracodawca ; praca
+deadline ; termin / ostateczny termin ; praca
+meeting ; spotkanie / zebranie ; praca
+to apply for ; ubiegać się o ; praca
+to be in charge of ; być odpowiedzialnym za ; praca
+promotion ; awans / promocja ; praca
+colleague ; kolega z pracy / współpracownik ; praca
+to resign ; rezygnować / złożyć wypowiedzenie ; praca
+to fire ; zwolnić ; praca
+skill ; umiejętność ; praca
+experience ; doświadczenie ; praca
+part-time ; w niepełnym wymiarze godzin ; praca
+retirement ; emerytura ; praca
+to dispatch/despatch ; wysyłać / wysłać ; praca
+invoice ; faktura ; praca
+staff ; personel ; praca
+bread ; chleb ; jedzenie
+butter ; masło ; jedzenie
+cheese ; ser ; jedzenie
+flour ; mąka ; jedzenie
+garlic ; czosnek ; jedzenie
+onion ; cebula ; jedzenie
+cabbage ; kapusta ; jedzenie
+mushroom ; grzyb / pieczarka ; jedzenie
+strawberry ; truskawka ; jedzenie
+cherry ; wiśnia / czereśnia ; jedzenie
+pear ; gruszka ; jedzenie
+beef ; wołowina ; jedzenie
+pork ; wieprzowina ; jedzenie
+chicken ; kurczak ; jedzenie
+salt ; sól ; jedzenie
+pepper ; pieprz / papryka ; jedzenie
+to boil ; gotować / zagotować ; jedzenie
+to fry ; smażyć ; jedzenie
+to bake ; piec ; jedzenie
+recipe ; przepis ; jedzenie
+meal ; posiłek ; jedzenie
+dessert ; deser ; jedzenie
+tasty ; smaczny ; jedzenie
+spicy ; ostry / pikantny ; jedzenie
+to run out of ; skończyć się (zapas) ; czasowniki frazowe
+to give up ; poddać się / rzucić (nałóg) ; czasowniki frazowe
+to look forward to ; nie móc się doczekać ; czasowniki frazowe
+to come up with ; wymyślić ; czasowniki frazowe
+to put off ; odkładać na później ; czasowniki frazowe
+to get on with ; dogadywać się z ; czasowniki frazowe
+to look after ; opiekować się ; czasowniki frazowe
+to turn down ; odrzucić / ściszyć ; czasowniki frazowe
+to find out ; dowiedzieć się ; czasowniki frazowe
+to set up ; założyć / zorganizować ; czasowniki frazowe
+to carry on ; kontynuować ; czasowniki frazowe
+to break down ; zepsuć się / załamać się ; czasowniki frazowe
+to pick up ; podnieść / odebrać ; czasowniki frazowe
+to show off ; popisywać się ; czasowniki frazowe
+to take off ; startować (samolot) / zdjąć ; czasowniki frazowe
+to work out ; ćwiczyć / rozwiązać ; czasowniki frazowe
+to make up ; zmyślić / pogodzić się ; czasowniki frazowe
+to get rid of ; pozbyć się ; czasowniki frazowe
+to keep up with ; nadążać za ; czasowniki frazowe
+to call off ; odwołać ; czasowniki frazowe
+to borrow ; pożyczać (od kogoś) ; czasowniki
+to lend ; pożyczać (komuś) ; czasowniki
+to earn ; zarabiać ; czasowniki
+to spend ; wydawać / spędzać ; czasowniki
+to remember ; pamiętać ; czasowniki
+to forget ; zapominać ; czasowniki
+to choose ; wybierać ; czasowniki
+to explain ; wyjaśniać ; czasowniki
+to improve ; poprawiać / ulepszać ; czasowniki
+to increase ; zwiększać / wzrastać ; czasowniki
+to decrease ; zmniejszać / maleć ; czasowniki
+to avoid ; unikać ; czasowniki
+to complain ; narzekać / składać reklamację ; czasowniki
+to suggest ; sugerować / proponować ; czasowniki
+to achieve ; osiągać ; czasowniki
+to allow ; pozwalać ; czasowniki
+to apologise (BrE) / apologize (AmE) ; przepraszać ; czasowniki
+to arrange ; organizować / układać ; czasowniki
+to behave ; zachowywać się ; czasowniki
+to compare ; porównywać ; czasowniki
+to deserve ; zasługiwać ; czasowniki
+to encourage ; zachęcać ; czasowniki
+to persuade ; przekonywać / namawiać ; czasowniki
+to rely on ; polegać na ; czasowniki
+to threaten ; grozić ; czasowniki
+to wonder ; zastanawiać się ; czasowniki
+reliable ; niezawodny / godny zaufania ; przymiotniki
+lazy ; leniwy ; przymiotniki
+brave ; odważny ; przymiotniki
+shy ; nieśmiały ; przymiotniki
+generous ; hojny ; przymiotniki
+stubborn ; uparty ; przymiotniki
+confident ; pewny siebie ; przymiotniki
+cheap ; tani ; przymiotniki
+expensive ; drogi (kosztowny) ; przymiotniki
+narrow ; wąski ; przymiotniki
+wide ; szeroki ; przymiotniki
+deep ; głęboki ; przymiotniki
+shallow ; płytki ; przymiotniki
+loud ; głośny ; przymiotniki
+quiet ; cichy ; przymiotniki
+dangerous ; niebezpieczny ; przymiotniki
+necessary ; konieczny / niezbędny ; przymiotniki
+obvious ; oczywisty ; przymiotniki
+rough ; szorstki / przybliżony ; przymiotniki
+smooth ; gładki ; przymiotniki
+sore throat ; ból gardła ; zdrowie
+headache ; ból głowy ; zdrowie
+fever ; gorączka ; zdrowie
+cough ; kaszel ; zdrowie
+injury ; uraz / kontuzja ; zdrowie
+prescription ; recepta ; zdrowie
+to recover ; wyzdrowieć / odzyskać ; zdrowie
+pharmacy (AmE) / chemist's (BrE) ; apteka ; zdrowie
+appointment ; wizyta / umówione spotkanie ; zdrowie
+painkiller ; środek przeciwbólowy ; zdrowie
+bruise ; siniak ; zdrowie
+to sneeze ; kichać ; zdrowie
+healthy ; zdrowy ; zdrowie
+blood ; krew ; zdrowie
+bone ; kość ; zdrowie
+password ; hasło ; technologia
+keyboard ; klawiatura ; technologia
+screen ; ekran ; technologia
+to download ; pobierać / ściągać ; technologia
+to upload ; przesyłać / wgrywać ; technologia
+to save ; zapisywać / oszczędzać / ratować ; technologia
+device ; urządzenie ; technologia
+battery ; bateria / akumulator ; technologia
+charger ; ładowarka ; technologia
+software ; oprogramowanie ; technologia
+update ; aktualizacja ; technologia
+to delete ; usuwać ; technologia
+attachment ; załącznik ; technologia
+to log in ; zalogować się ; technologia
+wireless ; bezprzewodowy ; technologia
+anger ; złość / gniew ; uczucia
+fear ; strach ; uczucia
+jealous ; zazdrosny ; uczucia
+proud ; dumny ; uczucia
+grateful ; wdzięczny ; uczucia
+disappointed ; rozczarowany ; uczucia
+embarrassed ; zawstydzony / zakłopotany ; uczucia
+relieved ; odczuwający ulgę ; uczucia
+lonely ; samotny ; uczucia
+anxious ; niespokojny / zaniepokojony ; uczucia
+excited ; podekscytowany ; uczucia
+bored ; znudzony ; uczucia
+furious ; wściekły ; uczucia
+to miss ; tęsknić / przegapić / chybić ; uczucia
+tree ; drzewo ; natura
+leaf ; liść ; natura
+river ; rzeka ; natura
+lake ; jezioro ; natura
+mountain ; góra ; natura
+forest ; las ; natura
+field ; pole ; natura
+coast ; wybrzeże ; natura
+weather ; pogoda ; natura
+rainbow ; tęcza ; natura
+lightning ; błyskawica ; natura
+thunder ; grzmot ; natura
+drought ; susza ; natura
+flood ; powódź ; natura
+squirrel ; wiewiórka ; natura
+tortoise ; żółw (lądowy) ; natura
+owl ; sowa ; natura
+bee ; pszczoła ; natura
+hobby ; hobby ; czas wolny
+board game ; gra planszowa ; czas wolny
+to go hiking ; chodzić na wędrówki ; czas wolny
+to knit ; robić na drutach ; czas wolny
+gardening ; ogrodnictwo / prace w ogrodzie ; czas wolny
+audience ; publiczność ; czas wolny
+exhibition ; wystawa ; czas wolny
+performance ; występ / wydajność ; czas wolny
+to fish ; łowić ryby ; czas wolny
+cinema (BrE) / movie theater (AmE) ; kino ; czas wolny
+novel ; powieść ; czas wolny
+to paint ; malować ; czas wolny
+league ; liga ; czas wolny
+referee ; sędzia (sportowy) ; czas wolny
